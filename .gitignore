@@ -18,3 +18,6 @@ venv/
 LLaMA-Factory/arpo_train_sft/dataset/*.jsonl
 LLaMA-Factory/LLaMA-Factory-backup
 LLaMA-Factory/.env.local
+
+# Public release only
+项目介绍/
